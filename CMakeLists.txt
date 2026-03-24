@@ -20,7 +20,7 @@ FetchContent_MakeAvailable(matplotplusplus)
 # si add_subdirectory(matplotplusplus)
 set_property(DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR} PROPERTY VS_STARTUP_PROJECT plot)
 
-add_executable(plot testmpl.cpp)
+add_executable(plot minimal_plt.cpp)
 
 # Lien avec Matplot++
 target_link_libraries(plot PUBLIC matplot)
